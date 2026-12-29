@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Cerrito Chinese Christian Church</title>
+<meta name="claude:search" content="A one-page church website with service times, what to expect on a first visit, weekly gatherings, contact details and a sermons page linking to YouTube videos. A starter template with placeholder information, styled with a deep blue arched header.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f8fb;--ink:#17233a;--deep:#1f3a68;--on:#ffffff;--gold:#f2b84b;--line:#cfd8e6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101827;--ink:#e8edf6;--deep:#243f70;--line:#33415c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101827;--ink:#e8edf6;--deep:#243f70;--line:#33415c;color-scheme:dark}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.15;margin:0 0 .6em}
+h1{font-size:clamp(2rem,6.5vw,3.4rem)}h2{font-size:1.8rem}
+header{background:var(--deep);color:var(--on);text-align:center;padding:1.2rem 1.2rem 5rem;border-radius:0 0 50% 50%/0 0 9rem 9rem}
+nav{align-items:center;display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem;margin-bottom:3.5rem}
+nav a{color:var(--on);text-decoration:none}
+header p{max-width:32rem;margin:0 auto 1.8rem}
+.btn{display:inline-block;background:var(--gold);color:#17233a;padding:.8rem 1.4rem;border-radius:99px;font-weight:600;text-decoration:none}
+main{max-width:42rem;margin:auto;padding:0 1.2rem}
+section{padding:3rem 0;border-bottom:1px solid var(--line)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.5rem;margin:0}
+dt{font-weight:600}dd{margin:0}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold)}
+footer{text-align:center;padding:2rem 1rem}
+[hidden]{display:none}
+.vids{list-style:none;padding:0}.vids li{padding:1rem 0;border-top:1px solid var(--line)}.vids a{font-weight:600;font-size:1.2rem}
+#lang{font:inherit;color:var(--on);background:none;border:1px solid var(--on);border-radius:99px;padding:0 .9rem;cursor:pointer}
+nav{position:relative;padding:0 6rem;min-height:44px}
+#lang{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+@media (max-width:640px){nav{padding:2.5rem 0 0;gap:1rem}#lang{top:0;transform:none}}
+#burger{display:none}
+@media (max-width:640px){
+nav{flex-direction:column;flex-wrap:nowrap;align-items:center;padding:44px 0 0;gap:1rem;margin-bottom:2.5rem}
+nav a[href="#top"]{position:absolute;top:0;left:50%;transform:translateX(-50%)}
+nav a:not([href="#top"]){display:none}
+#burger{display:block;position:absolute;left:0;top:0;width:44px;height:44px;background:none;border:0;color:var(--on);font-size:1.7rem;cursor:pointer}
+#lang{top:8px;transform:none}
+}
+#drawer,#shade{display:none}
+@media (max-width:640px){
+#drawer{display:flex;flex-direction:column;gap:.5rem;position:fixed;z-index:20;top:0;bottom:0;left:0;width:min(75%,18rem);overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + .8rem) 1.5rem 1rem;background:var(--deep);box-shadow:4px 0 20px #0006;transform:translateX(-105%);visibility:hidden;transition:transform .3s ease,visibility .3s}
+#drawer.open{transform:none;visibility:visible}
+#drawer a,#drawer button{color:var(--on);text-decoration:none;font:inherit;font-size:1.25rem;padding:.5rem 0}
+#drawer button{align-self:flex-end;background:none;border:0;cursor:pointer;font-size:2rem}
+#shade{display:block;position:fixed;z-index:19;inset:0;background:#0007;opacity:0;pointer-events:none;transition:opacity .3s}
+#drawer.open+#shade{opacity:1;pointer-events:auto}
+}
+@media (prefers-reduced-motion:reduce){#drawer,#shade{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<nav><button id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button><a href="#about">About</a><a href="#ministries">Ministries</a><a href="#top" aria-label="Home"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="display:block"><circle cx="22" cy="22" r="21" fill="#f2b84b"/><path d="M20 9h4v8h7v4h-7v14h-4V21h-7v-4h7z" fill="#17233a"/></svg></a><a href="#sermons">Sermons</a><a href="#contact">Contact</a><button id="lang" type="button">中文</button></nav>
+<div id="hero">
+<h1>El Cerrito Chinese Christian Church</h1>
+<p>A place to worship, ask questions and belong. Come as you are.</p>
+
+</div>
+</header>
+<div id="drawer"><button type="button" aria-label="Close menu">×</button><a href="#about">About</a><a href="#ministries">Ministries</a><a href="#sermons">Sermons</a><a href="#contact">Contact</a></div><div id="shade"></div>
+<main id="sermonpage" hidden>
+<section>
+<h2>Sermons</h2>
+<p>Watch our recent messages.</p>
+<div id="latest">
+<iframe src="https://www.youtube.com/embed/videoseries?list=PLO053_66hS-nvslscOO-dtnQZB8jlzKJR" title="Sermons" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="width:100%;aspect-ratio:16/9;border:0"></iframe>
+</div>
+<p><a class="btn" href="https://www.youtube.com/playlist?list=PLO053_66hS-nvslscOO-dtnQZB8jlzKJR" target="_blank" rel="noopener">Watch sermons on YouTube</a></p>
+</section>
+</main>
+<main id="aboutpage" hidden>
+<section>
+<h2>About us</h2>
+<p>El Cerrito Chinese Christian Church worships on Sundays in English and Chinese.</p>
+</section>
+<section>
+<h2>Our story</h2>
+<p>Church history coming soon.</p>
+</section>
+<section>
+<h2>What we believe</h2>
+<p>Our statement of faith coming soon.</p>
+</section>
+</main>
+<main id="minpage" hidden>
+<section>
+<h2>Ministries</h2>
+<dl>
+<dt>Children</dt><dd>Details coming soon.</dd>
+<dt>Youth</dt><dd>Details coming soon.</dd>
+<dt>Adult fellowship</dt><dd>Details coming soon.</dd>
+<dt>Outreach</dt><dd>Details coming soon.</dd>
+</dl>
+</section>
+</main>
+<main id="contactpage" hidden>
+<section>
+<h2>Get in touch</h2>
+<p>Have a question or a prayer request? Email <a href="mailto:e4conline@gmail.com">e4conline@gmail.com</a> or call (510) 559-8448.</p>
+<h2>Address</h2>
+<p>6830 Stockton Ave, El Cerrito, CA 94530</p>
+<p><a class="btn" href="https://maps.app.goo.gl/GTgcLKDKWSoExe9h6" target="_blank" rel="noopener">Get directions</a></p>
+<h2>Sunday worship</h2>
+<dl>
+<dt>10:00 am</dt><dd>English worship</dd>
+<dt>11:15 am</dt><dd>Chinese worship</dd>
+</dl>
+<p><strong>First Sunday of the month: combined English and Chinese worship at 11:15 am.</strong></p>
+</section>
+</main>
+<main id="home">
+<section id="visit">
+<h2>Sunday worship</h2>
+<dl>
+<dt>10:00 am</dt><dd>English worship</dd>
+<dt>11:15 am</dt><dd>Chinese worship</dd>
+</dl>
+<p><strong>First Sunday of the month: combined English and Chinese worship at 11:15 am.</strong></p>
+<p>6830 Stockton Ave, El Cerrito, CA 94530</p>
+<p>Services include music, prayer and a message from the Bible. Dress however you’re comfortable. Children’s classes run during the service, and coffee follows.</p>
+</section>
+<section id="gather">
+<h2>Through the week</h2>
+<dl>
+<dt>Wednesday</dt><dd>Bible study, 7:00 pm</dd>
+<dt>Friday</dt><dd>Youth night, 6:30 pm</dd>
+<dt>Saturday</dt><dd>Food pantry, 9:00 to 11:00 am</dd>
+</dl>
+</section>
+</main>
+<footer>El Cerrito Chinese Christian Church</footer>
+<script>
+function show(){var h=location.hash.slice(1),s=h==='sermons',a=h==='about',m=h==='ministries',c=h==='contact';document.getElementById('sermonpage').hidden=!s;document.getElementById('home').hidden=s||a||m||c;document.getElementById('contactpage').hidden=!c;document.getElementById('minpage').hidden=!m;document.getElementById('aboutpage').hidden=!a;document.getElementById('hero').hidden=s||a||m||c;if(s||a||m||c)scrollTo(0,0);else if(h){var e=document.getElementById(h);if(e)e.scrollIntoView()}}
+addEventListener('hashchange',show);show();
+</script>
+<script>
+// Paste your YouTube Data API key between the quotes
+const KEY = '';
+(async () => {
+  if (!KEY) return; // the playlist player stays in place
+  try {
+    let items = [], page = '';
+    do {
+      const r = await fetch('https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&maxResults=50&playlistId=PLO053_66hS-nvslscOO-dtnQZB8jlzKJR&key=' + KEY + '&pageToken=' + page);
+      if (!r.ok) throw new Error(r.status);
+      const d = await r.json();
+      items.push(...d.items);
+      page = d.nextPageToken || '';
+    } while (page);
+    // Private and deleted videos have no publish date
+    const newest = items.filter(v => v.contentDetails.videoPublishedAt)
+      .sort((a, b) => b.contentDetails.videoPublishedAt.localeCompare(a.contentDetails.videoPublishedAt))
+      .slice(0, 5);
+    if (!newest.length) return;
+    document.getElementById('latest').replaceChildren(...newest.flatMap(v => {
+      const h = document.createElement('h3'), f = document.createElement('iframe');
+      h.textContent = v.snippet.title;
+      f.src = 'https://www.youtube.com/embed/' + v.contentDetails.videoId;
+      f.title = v.snippet.title;
+      f.loading = 'lazy';
+      f.allow = 'encrypted-media; picture-in-picture; fullscreen';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.style.cssText = 'width:100%;aspect-ratio:16/9;border:0';
+      return [h, f];
+    }));
+  } catch (e) { console.warn('Could not load latest sermons', e); }
+})();
+</script>
+<script>
+(() => {
+  const T = {"Address": "地址", "Get directions": "查看路線", "<strong>First Sunday of the month: combined English and Chinese worship at 11:15 am.</strong>": "<strong>每月第一個主日：上午 11:15 中英文聯合崇拜。</strong>", "Ministries": "事工", "Children": "兒童事工", "Youth": "青年事工", "Adult fellowship": "成人團契", "Outreach": "外展事工", "Details coming soon.": "詳情即將公佈。", "About": "關於我們", "About us": "關於我們", "El Cerrito Chinese Christian Church worships on Sundays in English and Chinese.": "本教會主日設有英語及中文崇拜。", "Our story": "教會歷史", "Church history coming soon.": "教會歷史即將上載。", "What we believe": "我們的信仰", "Our statement of faith coming soon.": "信仰宣言即將上載。", "Visit": "來訪", "Gather": "聚會", "Sermons": "講道", "Contact": "聯絡", "A place to worship, ask questions and belong. Come as you are.": "一起敬拜、探索信仰、找到歸屬。歡迎您來。", "Plan your visit": "計劃來訪", "Sunday worship": "主日崇拜", "10:00 am": "上午 10:00", "11:15 am": "上午 11:15", "English worship": "英語崇拜", "Chinese worship": "中文崇拜", "Services include music, prayer and a message from the Bible. Dress however you’re comfortable. Children’s classes run during the service, and coffee follows.": "崇拜包括詩歌、禱告和聖經信息。衣著以舒適為主。崇拜期間設有兒童班，會後備有咖啡。", "Through the week": "週間聚會", "Wednesday": "週三", "Friday": "週五", "Saturday": "週六", "Bible study, 7:00 pm": "查經，晚上 7:00", "Youth night, 6:30 pm": "青年聚會，晚上 6:30", "Food pantry, 9:00 to 11:00 am": "食物分發，上午 9:00 至 11:00", "Get in touch": "聯絡我們", "Have a question or a prayer request? Email <a href=\"mailto:e4conline@gmail.com\">e4conline@gmail.com</a> or call (510) 559-8448.": "有問題或代禱事項？請電郵 <a href=\"mailto:e4conline@gmail.com\">e4conline@gmail.com</a> 或致電 (510) 559-8448。", "Watch our recent messages.": "觀看近期講道。", "Watch sermons on YouTube": "在 YouTube 觀看講道"};
+  const els = [...document.querySelectorAll('nav a,#drawer a,h2,dt,dd,p,a.btn')].map(e => [e, e.innerHTML.trim()]).filter(x => T[x[1]]);
+  const b = document.getElementById('lang');
+  let zh = false;
+  try { zh = localStorage.getItem('lang') === 'zh'; } catch (e) {}
+  const apply = () => {
+    els.forEach(([e, en]) => e.innerHTML = zh ? T[en] : en);
+    document.documentElement.lang = zh ? 'zh-Hant' : 'en';
+    b.textContent = zh ? 'English' : '中文';
+  };
+  b.onclick = () => { zh = !zh; apply(); try { localStorage.setItem('lang', zh ? 'zh' : 'en'); } catch (e) {} };
+  apply();
+})();
+</script>
+<script>
+(() => {
+  const d = document.getElementById('drawer'), b = document.getElementById('burger');
+  const set = o => { d.classList.toggle('open', o); b.setAttribute('aria-expanded', o); };
+  b.onclick = () => set(true);
+  d.addEventListener('click', e => { if (e.target.closest('a,button')) set(false); });
+  document.getElementById('shade').onclick = () => set(false);
+  addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+})();
+</script>
+</body>
+</html>
